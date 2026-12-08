@@ -1,0 +1,9 @@
+{
+  "description": "A mobile-first web app for garment QC inspectors in Bangladesh: create an inspection job by PO, factory and buyer, work through a per-buyer checklist with pass/fail and photo evidence, enter defects for an automatic AQL accept/reject verdict, and export a buyer-ready inspection report.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "QC Inspector Assistant",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "qc-inspector-assistant"
+}
